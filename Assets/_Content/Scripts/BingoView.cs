@@ -60,7 +60,7 @@ public class BingoView : MonoBehaviour
                 // Clicks toggle the bingo mark without keeping Unity's selection tint.
                 button.navigation = new Navigation { mode = Navigation.Mode.None };
                 var colors = button.colors;
-                colors.highlightedColor = new Color(.94f, .92f, .89f);
+                colors.highlightedColor = colors.normalColor;
                 colors.pressedColor = new Color(.87f, .83f, .79f);
                 colors.selectedColor = new Color(.96f, .94f, .91f);
                 button.colors = colors;
