@@ -71,9 +71,9 @@ public static class BingoStyle
         var button = background.gameObject.AddComponent<Button>();
         button.targetGraphic = background;
         var colors = button.colors;
-        colors.highlightedColor = new Color(.91f, .87f, .84f);
+        colors.highlightedColor = colors.normalColor;
         colors.pressedColor = new Color(.77f, .71f, .67f);
-        colors.selectedColor = new Color(.94f, .91f, .87f);
+        colors.selectedColor = colors.normalColor;
         button.colors = colors;
         if (!primary) Border(background.transform, w, h, Ink);
         Text(background.transform, "Label", label, font, 30, icon.HasValue ? 68 : 16, 0,
@@ -129,7 +129,7 @@ public static class BingoStyle
     public static void Footer(Transform parent, TMP_FontAsset font, float w, float y)
     {
         Fill(parent, "Footer rule", 48, y, w - 96, 1.5f, Ink);
-        Text(parent, "Motto", "ИНТЕЛЛЕКТ  ·  АЗАРТ  ·  КОМАНДА", font, 18, 48, y + 12, (w - 96) * .6f, 38, Ink);
+        Text(parent, "Motto", "ЧГК-БИНГО V3.01", font, 18, 48, y + 12, (w - 96) * .6f, 38, Ink);
         Text(parent, "Footer title", "ЧТО? ГДЕ? КОГДА?", font, 18, w * .6f, y + 12, w * .4f - 48, 38, Red, TextAlignmentOptions.MidlineRight);
     }
 }

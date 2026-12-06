@@ -30,10 +30,5 @@ public class MainMenuView : MonoBehaviour
             BingoStyle.Button(panel, regular, saved == null ? "НАЧАТЬ ИГРУ" : "ПРОДОЛЖИТЬ", 28,
                 cardH - 66, cardW - 56, 48, () => open(preset), saved != null);
         }
-        float cardsBottom = cardTop + (wide ? cardH : presets.Length * (cardH + 26) - 26);
-        float infoY = cardsBottom + 44;
-        BingoStyle.Fill(transform, "Info rule", 48, infoY - 20, width - 96, 1, BingoStyle.Gray);
-        BingoStyle.Text(transform, "How to play", "Отмечайте события во время игры.\nСоберите строку, столбец или диагональ.",
-            regular, wide ? 24 : 28, 48, infoY, width - 96, wide ? 70 : 100, BingoStyle.Ink);
     }
 }
